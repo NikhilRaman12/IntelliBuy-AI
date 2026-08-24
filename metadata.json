@@ -1,0 +1,6 @@
+{
+  "name": "IntelliBuy - AI Shopping & Decision Assistant",
+  "description": "Adaptive AI shopping advisor that understands intent, budget, and constraints to search, rank, compare, and provide explainable buying decisions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
